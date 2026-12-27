@@ -1,4 +1,4 @@
-﻿"""SmartPolicyTranslator â€” translate natural-language regulation into REAL,
+"""SmartPolicyTranslator â€” translate natural-language regulation into REAL,
 schema-conformant IAIso policy files and wire them into your architecture.
 
 Emits IAIso v1 policy documents (see spec/iaiso/policy.schema.json), validates
