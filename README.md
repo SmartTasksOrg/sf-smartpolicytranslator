@@ -79,7 +79,7 @@ See a bare policy turn into a concrete gap list, then a validated, enforceable a
 ## 🔬  Proof
 
 ```
- ✓ pip install sf-smartpolicytranslator   imports out of the box
+ ✓ imports out of the box
  ✓ output is validated                    against a schema (and conformance vectors), not free text
  ✓ drift is a build failure                validate() is a deterministic CI gate
  ✓ symptom tests pass                      real validate()/apply_defaults() on the exact failures above
