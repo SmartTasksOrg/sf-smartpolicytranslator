@@ -3,7 +3,7 @@
 **The standards tell you *what*; this emits the *how* — ingest the document, get back a validated, machine-enforceable IAIso policy file.**
 
 ```
-pip install sf-smartpolicytranslator      # one command · imports out of the box
+pip install sf-smartpolicytranslator
 ```
 
 Keywords: AI compliance as code · OWASP Agentic Top 10 · NIST AI RMF · ISO 42001 · EU AI Act · policy-as-code · AI governance enforcement · audit evidence for AI agents · control drift.
